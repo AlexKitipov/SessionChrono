@@ -7,6 +7,8 @@
 SessionChrono is a smart clipboard‑logging notepad that automatically saves copied text into categorized files with timestamps. Includes a built‑in editor, history panel, search, ZIP archiving, sound alerts, and daily log organization. A fast and minimal tool for developers and creators.
 
 # SessionChrono
+👉 **Download the installer:**  
+[Click here to download SessionChrono Setup](https://github.com/AlexKitipov/SessionChrono/raw/main/SessionChrono%20setup.exe)
 
 A smart clipboard‑logging notepad that automatically saves copied text into categorized files with timestamps. Includes a built‑in editor, history panel, search, ZIP archiving, sound alerts, and daily log organization. A fast and minimal tool for developers and creators.
 
