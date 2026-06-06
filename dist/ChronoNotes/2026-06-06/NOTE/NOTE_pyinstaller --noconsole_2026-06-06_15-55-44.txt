@@ -1,0 +1,1 @@
+pyinstaller --noconsole --onefile --icon="SessionChrono.ico" "SessionChrono.py"
