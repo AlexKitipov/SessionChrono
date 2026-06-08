@@ -98,3 +98,4 @@ A smart clipboard‑logging notepad that automatically saves copied text into ca
 
 SessionChrono organizes logs automatically:
 
+Built with support from Microsoft Copilot
